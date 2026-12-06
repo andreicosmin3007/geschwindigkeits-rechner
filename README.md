@@ -5,8 +5,6 @@ Ein einfacher CLI-Rechner in C++ zur Berechnung von Geschwindigkeit, Strecke und
 ## Formeln
 
 - **Geschwindigkeit ($v$):** $v = \frac{s}{t}$
-- **Strecke ($s$):** $s = v \cdot t$
-- **Zeit ($t$):** $t = \frac{s}{v}$
 
 ## Kompilieren & Ausführen
 
